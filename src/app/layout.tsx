@@ -16,21 +16,24 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://hitendramalviya.com"),
-  title: "Hitendra Malviya — Engineering Leader & JavaScript Expert",
+  title: "Hitendra Malviya — Frontend Architect & Engineering Leader",
   description:
-    "Engineering leader with 15+ years of experience building elegant, scalable applications with React, Next.js, and Node.js — mentoring engineers and exploring AI-driven development.",
+    "Frontend architect and Technical Director with 15+ years scaling enterprise web platforms — UI architecture strategy, React and Next.js, AI-driven engineering, and mentorship.",
   alternates: { canonical: "/" },
   authors: [{ name: "Hitendra Malviya", url: "https://hitendramalviya.com" }],
   creator: "Hitendra Malviya",
   keywords: [
     "Hitendra Malviya",
-    "Engineering Leader",
     "Frontend Architect",
+    "Technical Director",
+    "Engineering Leader",
+    "UI Architecture",
     "JavaScript",
     "TypeScript",
     "React",
     "Next.js",
     "Node.js",
+    "AI-driven Development",
     "Mentorship",
   ],
   robots: {
@@ -41,12 +44,14 @@ export const metadata: Metadata = {
   // verification: { google: "<Search Console HTML-tag token>" } — only needed if
   // verifying via meta tag instead of a DNS TXT record.
   openGraph: {
-    title: "Hitendra Malviya — Engineering Leader & JavaScript Expert",
+    title: "Hitendra Malviya — Frontend Architect & Engineering Leader",
     description:
-      "15+ years crafting scalable web platforms, mentoring engineers, and exploring AI-driven development.",
+      "15+ years architecting scalable frontend platforms for global enterprises — React, Next.js, AI-driven engineering, and mentorship.",
     url: "https://hitendramalviya.com",
     siteName: "Hitendra Malviya",
-    images: [{ url: "/me.jpg", width: 800, height: 800, alt: "Hitendra Malviya" }],
+    images: [
+      { url: "/hitendra.png", width: 1253, height: 832, alt: "Hitendra Malviya" },
+    ],
     type: "website",
   },
 };

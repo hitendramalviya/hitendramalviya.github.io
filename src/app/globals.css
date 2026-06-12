@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-base: #0a0a0c;
-  --color-surface: #121215;
-  --color-raised: #1a1a1e;
-  --color-edge: #26262b;
-  --color-ink: #f4f4f0;
-  --color-soft: #b3b3ab;
-  --color-faint: #84847d;
-  --color-ember: #ed5b2d;
-  --color-ember-soft: #f0764f;
-  --color-amber: #ffce6d;
+  --color-base: #060b16;
+  --color-surface: #0b1322;
+  --color-raised: #131e33;
+  --color-edge: #1e2a44;
+  --color-ink: #edf2fa;
+  --color-soft: #9dacc3;
+  --color-faint: #64748b;
+  --color-accent: #2563eb;
+  --color-accent-soft: #3b82f6;
+  --color-glow: #38bdf8;
 
   /* Light "paper" surface for the printable resume route */
   --color-paper: #fffdf9;
@@ -45,7 +45,7 @@ body {
 }
 
 ::selection {
-  background-color: var(--color-ember);
+  background-color: var(--color-accent);
   color: #fff;
 }
 

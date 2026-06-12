@@ -106,17 +106,10 @@ const interests = [
   "Music",
 ];
 
-const certifications = [
-  "Business Process Framework (eTOM) — Foundation",
-  "Information Framework (SID) — Foundation",
-  "Application Framework (TAM) — Foundation",
-  "Open Digital Framework — Foundation",
-];
-
 function SectionTitle({ children }: { children: React.ReactNode }) {
   return (
     <h2 className="flex items-center gap-2 font-display text-[14px] font-bold uppercase tracking-[0.14em] text-paper-ink">
-      <span aria-hidden="true" className="h-4 w-1 rounded-full bg-gradient-to-b from-ember to-amber" />
+      <span aria-hidden="true" className="h-4 w-1 rounded-full bg-gradient-to-b from-accent to-glow" />
       {children}
     </h2>
   );
@@ -128,7 +121,7 @@ export default function ResumePage() {
       <div className="mx-auto mb-6 flex w-full max-w-[210mm] flex-wrap items-center justify-between gap-4 print:hidden">
         <Link
           href="/"
-          className="inline-flex min-h-11 items-center gap-2 rounded-xl px-2 text-sm font-medium text-soft transition-colors duration-200 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ember"
+          className="inline-flex min-h-11 items-center gap-2 rounded-xl px-2 text-sm font-medium text-soft transition-colors duration-200 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           <ArrowLeftIcon className="size-4" />
           hitendramalviya.com
@@ -137,13 +130,13 @@ export default function ResumePage() {
       </div>
 
       <article className="mx-auto w-full max-w-[210mm] bg-paper text-paper-ink shadow-2xl [print-color-adjust:exact] [-webkit-print-color-adjust:exact] print:max-w-none print:shadow-none">
-        <div aria-hidden="true" className="h-1.5 bg-gradient-to-r from-ember via-ember-soft to-amber" />
+        <div aria-hidden="true" className="h-1.5 bg-gradient-to-r from-accent via-accent-soft to-glow" />
 
         {/* Header */}
         <header className="flex flex-col gap-6 px-9 pb-3 pt-6 sm:flex-row sm:items-center print:flex-row print:items-center">
-          <div className="shrink-0 self-center rounded-full bg-gradient-to-br from-ember to-amber p-[3px]">
+          <div className="shrink-0 self-center rounded-full bg-gradient-to-br from-accent to-glow p-[3px]">
             <Image
-              src="/me.jpg"
+              src="/hitendra.png"
               alt="Portrait of Hitendra Malviya"
               width={128}
               height={128}
@@ -155,7 +148,7 @@ export default function ResumePage() {
             <h1 className="font-display text-[34px] font-bold leading-none tracking-tight">
               Hitendra Malviya
             </h1>
-            <p className="mt-2 text-[12.5px] font-semibold uppercase tracking-[0.12em] text-ember">
+            <p className="mt-2 text-[12.5px] font-semibold uppercase tracking-[0.12em] text-accent">
               Frontend Architect · Engineering Leader · JavaScript &amp; React Mentor
             </p>
             <p className="mt-3 max-w-[120mm] text-[11px] leading-relaxed text-paper-soft">
@@ -168,7 +161,7 @@ export default function ResumePage() {
           <ul className="shrink-0 space-y-2 text-[10px] text-paper-soft sm:max-w-[54mm] print:max-w-[54mm]">
             {contact.map(({ Icon, label, href }) => (
               <li key={label} className="flex items-center gap-2">
-                <Icon className="size-3.5 shrink-0 text-ember" />
+                <Icon className="size-3.5 shrink-0 text-accent" />
                 {href ? (
                   <a href={href} className="truncate hover:text-paper-ink">
                     {label}
@@ -194,7 +187,7 @@ export default function ResumePage() {
                   <h3 className="font-display text-[13.5px] font-bold leading-snug">
                     {job.role}
                   </h3>
-                  <p className="text-[11.5px] font-semibold text-ember">{job.company}</p>
+                  <p className="text-[11.5px] font-semibold text-accent">{job.company}</p>
                   <p className="mt-0.5 flex justify-between gap-3 text-[10px] italic text-paper-faint">
                     <span>{job.period}</span>
                     <span>{job.location}</span>
@@ -202,7 +195,7 @@ export default function ResumePage() {
                   <ul className="mt-2 space-y-1.5">
                     {job.points.map((point) => (
                       <li key={point} className="flex gap-2 text-[10.5px] leading-relaxed text-paper-soft">
-                        <span aria-hidden="true" className="mt-[6px] size-1 shrink-0 rounded-full bg-ember" />
+                        <span aria-hidden="true" className="mt-[6px] size-1 shrink-0 rounded-full bg-accent" />
                         {point}
                       </li>
                     ))}
@@ -235,7 +228,7 @@ export default function ResumePage() {
               <ul className="mt-3 space-y-2">
                 {community.map((item) => (
                   <li key={item} className="flex gap-2 text-[10.5px] leading-relaxed text-paper-soft">
-                    <span aria-hidden="true" className="mt-[6px] size-1 shrink-0 rounded-full bg-amber" />
+                    <span aria-hidden="true" className="mt-[6px] size-1 shrink-0 rounded-full bg-glow" />
                     {item}
                   </li>
                 ))}
@@ -251,23 +244,9 @@ export default function ResumePage() {
                 {skills.map((skill) => (
                   <li
                     key={skill}
-                    className="rounded-md bg-ember/10 px-2.5 py-1 text-[10px] font-semibold text-ember"
+                    className="rounded-md bg-accent/10 px-2.5 py-1 text-[10px] font-semibold text-accent"
                   >
                     {skill}
-                  </li>
-                ))}
-              </ul>
-            </section>
-
-            <section aria-label="Certifications">
-              <SectionTitle>Certifications</SectionTitle>
-              <p className="mt-4 text-[10px] font-semibold uppercase tracking-wider text-paper-faint">
-                TM Forum
-              </p>
-              <ul className="mt-1.5 space-y-1.5">
-                {certifications.map((cert) => (
-                  <li key={cert} className="text-[10.5px] leading-snug text-paper-soft">
-                    {cert}
                   </li>
                 ))}
               </ul>

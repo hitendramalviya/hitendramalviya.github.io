@@ -4,31 +4,40 @@ import { Expertise } from "@/components/expertise";
 import { Footer } from "@/components/footer";
 import { Hero } from "@/components/hero";
 import { Journey } from "@/components/journey";
+import { Leadership } from "@/components/leadership";
 import { Nav } from "@/components/nav";
+import { Work } from "@/components/work";
 
 const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Hitendra Malviya",
-  jobTitle: "Engineering Leader",
+  jobTitle: "Technical Director & Frontend Architect",
   description:
-    "Engineering leader with 15+ years of experience building elegant, scalable applications with React, Next.js, and Node.js — mentoring engineers and exploring AI-driven development.",
+    "Frontend architect and engineering leader with 15+ years of experience scaling enterprise web platforms with React and Next.js — defining UI architecture strategy, mentoring engineers, and driving AI-native development.",
   url: "https://hitendramalviya.com",
-  image: "https://hitendramalviya.com/me.jpg",
+  image: "https://hitendramalviya.com/hitendra.png",
+  worksFor: {
+    "@type": "Organization",
+    name: "Comviva",
+  },
   sameAs: [
     "https://www.linkedin.com/in/hitendra-malviya-38398918/",
     "https://github.com/hitendramalviya",
     "https://www.instagram.com/procodinghq/",
   ],
   knowsAbout: [
+    "Frontend Architecture",
     "JavaScript",
     "TypeScript",
     "React",
     "Next.js",
     "Node.js",
-    "Frontend Architecture",
+    "Design Systems",
+    "Web Performance",
     "Engineering Leadership",
-    "AI-driven Development",
+    "Generative AI",
+    "Agentic AI Development",
   ],
 };
 
@@ -44,6 +53,8 @@ export default function Home() {
         <Hero />
         <About />
         <Expertise />
+        <Work />
+        <Leadership />
         <Journey />
         <Contact />
       </main>

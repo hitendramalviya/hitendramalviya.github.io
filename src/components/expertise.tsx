@@ -1,26 +1,48 @@
-import { CodeIcon, LayersIcon, SparklesIcon, UsersIcon } from "./icons";
+import {
+  BotIcon,
+  CodeIcon,
+  ComponentIcon,
+  LayersIcon,
+  WrenchIcon,
+} from "./icons";
 import { SectionHeading } from "./section-heading";
 
 const areas = [
   {
+    Icon: BotIcon,
+    title: "AI-Driven Engineering",
+    body: "Embedding generative AI into the frontend lifecycle: agentic coding workflows, AI-assisted reviews, routine-task automation — and the governance to adopt all of it safely across an organization.",
+    tags: [
+      "Anthropic Claude",
+      "Agentic workflows",
+      "AI productivity tooling",
+      "Adoption governance",
+    ],
+    featured: true,
+  },
+  {
     Icon: CodeIcon,
-    title: "JavaScript & Frontend",
-    body: "Mastery of React, Next.js, and Node.js with responsive, accessible interfaces grounded in solid web fundamentals and modern tooling.",
+    title: "Frameworks & Core Ecosystems",
+    body: "Enterprise React and Next.js at scale, built on JavaScript and TypeScript fundamentals that predate the frameworks.",
+    tags: ["React", "Next.js", "TypeScript", "Node.js"],
   },
   {
     Icon: LayersIcon,
-    title: "Application Architecture",
-    body: "Scalable, maintainable system design with a focus on long-term performance — architectures that improve both speed and user experience.",
+    title: "Architecture Practices",
+    body: "Scalable application structures, deliberate state management, server-side rendering, and performance treated as a budget — not an afterthought.",
+    tags: ["SSR / ISR", "State management", "Micro-frontend patterns", "Web performance", "Security"],
   },
   {
-    Icon: UsersIcon,
-    title: "Mentorship & Coaching",
-    body: "Guiding developers to learn fast, collaborate effectively, and reach their career goals — building productive teams across diverse projects.",
+    Icon: ComponentIcon,
+    title: "Design Systems & Styling",
+    body: "Token-driven design systems and component architectures that keep large products visually consistent without slowing teams down.",
+    tags: ["Tailwind CSS", "Design tokens", "Component-driven UI", "Accessibility"],
   },
   {
-    Icon: SparklesIcon,
-    title: "AI & Innovation",
-    body: "Leveraging AI to streamline development workflows, increase efficiency, and solve complex technical challenges creatively.",
+    Icon: WrenchIcon,
+    title: "Build, Tooling & Delivery",
+    body: "The pipeline as a product: fast builds, automated review gates, and CI/CD that makes quality the default path.",
+    tags: ["Monorepos", "Webpack / Vite", "CI/CD", "Review automation"],
   },
 ];
 
@@ -28,20 +50,38 @@ export function Expertise() {
   return (
     <section id="expertise" className="scroll-mt-28 px-4 py-20">
       <div className="mx-auto max-w-5xl">
-        <SectionHeading eyebrow="Expertise" title="What I do best" />
-        <div className="mt-10 grid gap-5 sm:grid-cols-2">
-          {areas.map(({ Icon, title, body }) => (
+        <SectionHeading
+          eyebrow="Technical Arsenal"
+          title="Depth where it compounds"
+        />
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {areas.map(({ Icon, title, body, tags, featured }) => (
             <article
               key={title}
-              className="group rounded-2xl border border-edge bg-surface p-6 transition-colors duration-200 hover:border-ember/50 sm:p-8"
+              className={`group rounded-2xl border border-edge bg-surface p-6 transition-colors duration-200 hover:border-accent/50 sm:p-7 ${
+                featured ? "sm:col-span-2" : ""
+              }`}
             >
-              <div className="flex size-12 items-center justify-center rounded-xl bg-raised text-ember transition-colors duration-200 group-hover:bg-ember group-hover:text-white">
-                <Icon className="size-6" />
+              <div className="flex size-11 items-center justify-center rounded-xl bg-raised text-glow transition-colors duration-200 group-hover:bg-accent group-hover:text-white">
+                <Icon className="size-5" />
               </div>
-              <h3 className="mt-5 font-display text-xl font-semibold text-ink">
+              <h3 className="mt-5 font-display text-lg font-semibold text-ink sm:text-xl">
                 {title}
               </h3>
-              <p className="mt-3 leading-relaxed text-soft">{body}</p>
+              {/* text-[1rem], not text-base: --color-base makes text-base a color utility */}
+              <p className="mt-2.5 text-sm leading-relaxed text-soft sm:text-[1rem]">
+                {body}
+              </p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {tags.map((tag) => (
+                  <li
+                    key={tag}
+                    className="rounded-full border border-edge bg-raised px-3 py-1 text-xs font-medium text-soft"
+                  >
+                    {tag}
+                  </li>
+                ))}
+              </ul>
             </article>
           ))}
         </div>
