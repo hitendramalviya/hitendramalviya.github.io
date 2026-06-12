@@ -1,25 +1,54 @@
 import type { Metadata } from "next";
-import { AppRouterCacheProvider } from "@mui/material-nextjs/v15-appRouter";
-import { ThemeProvider } from "@mui/material/styles";
-import CssBaseline from "@mui/material/CssBaseline";
-import "@fontsource/roboto/300.css";
-import "@fontsource/roboto/400.css";
-import "@fontsource/roboto/500.css";
-import "@fontsource/roboto/700.css";
-import { Roboto } from "next/font/google";
+import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
-import theme from "../theme";
 
-const roboto = Roboto({
-  weight: ["300", "400", "500", "700"],
+const inter = Inter({
   subsets: ["latin"],
+  variable: "--font-inter",
   display: "swap",
-  variable: "--font-roboto",
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-space-grotesk",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Hitendra Malviya",
-  description: "JavaScript Expert | Mentor | Coach",
+  metadataBase: new URL("https://hitendramalviya.com"),
+  title: "Hitendra Malviya — Engineering Leader & JavaScript Expert",
+  description:
+    "Engineering leader with 15+ years of experience building elegant, scalable applications with React, Next.js, and Node.js — mentoring engineers and exploring AI-driven development.",
+  alternates: { canonical: "/" },
+  authors: [{ name: "Hitendra Malviya", url: "https://hitendramalviya.com" }],
+  creator: "Hitendra Malviya",
+  keywords: [
+    "Hitendra Malviya",
+    "Engineering Leader",
+    "Frontend Architect",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Mentorship",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
+  },
+  // verification: { google: "<Search Console HTML-tag token>" } — only needed if
+  // verifying via meta tag instead of a DNS TXT record.
+  openGraph: {
+    title: "Hitendra Malviya — Engineering Leader & JavaScript Expert",
+    description:
+      "15+ years crafting scalable web platforms, mentoring engineers, and exploring AI-driven development.",
+    url: "https://hitendramalviya.com",
+    siteName: "Hitendra Malviya",
+    images: [{ url: "/me.jpg", width: 800, height: 800, alt: "Hitendra Malviya" }],
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -28,15 +57,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={roboto.variable}>
-        <AppRouterCacheProvider>
-          <ThemeProvider theme={theme}>
-            <CssBaseline />
-            {children}
-          </ThemeProvider>
-        </AppRouterCacheProvider>
-      </body>
+    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
+      <body className="font-sans antialiased">{children}</body>
     </html>
   );
 }

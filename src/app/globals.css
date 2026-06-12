@@ -1,48 +1,60 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme inline {
+  --color-base: #0a0a0c;
+  --color-surface: #121215;
+  --color-raised: #1a1a1e;
+  --color-edge: #26262b;
+  --color-ink: #f4f4f0;
+  --color-soft: #b3b3ab;
+  --color-faint: #84847d;
+  --color-ember: #ed5b2d;
+  --color-ember-soft: #f0764f;
+  --color-amber: #ffce6d;
+
+  /* Light "paper" surface for the printable resume route */
+  --color-paper: #fffdf9;
+  --color-paper-ink: #1c1c20;
+  --color-paper-soft: #44444b;
+  --color-paper-faint: #75757d;
+  --color-paper-edge: #e9e5dd;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-base);
+  color: var(--color-ink);
 }
 
-blockquote {
-	position: relative;
-  color: #f6f6e9;
-  font-size: 18px;
+::selection {
+  background-color: var(--color-ember);
+  color: #fff;
 }
 
-blockquote:before,
-blockquote:after {
-	position: absolute;
-	color: #f1efe6;
-	font-size: 4rem;
-	width: 4rem;
-	height: 4rem;
-}
-
-blockquote:before {
-	content: '“';
-	left: -42px;
-	top: -2rem;
-}
-
-blockquote:after {
-	content: '”';
-	right: -64px;
-	bottom: -34px;
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  body {
+    background-color: var(--color-paper);
+  }
 }
