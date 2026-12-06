@@ -16,7 +16,7 @@ const personJsonLd = {
   jobTitle: person.jobTitle,
   description: seo.personDescription,
   url: site.url,
-  image: new URL(site.portrait.src, site.url).toString(),
+  image: new URL(site.socialImage.src, site.url).toString(),
   worksFor: { "@type": "Organization", name: person.employer },
   sameAs: socials.map((s) => s.href),
   knowsAbout: seo.knowsAbout,

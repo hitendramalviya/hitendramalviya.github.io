@@ -52,11 +52,19 @@ export const site = {
   url: "https://hitendramalviya.com",
   domain: "hitendramalviya.com",
   repoUrl: "https://github.com/hitendramalviya/hitendramalviya.github.io",
+  /** 4:5 head-and-shoulders crop used in the hero and on the resume. */
   portrait: {
-    src: "/hitendra.png",
-    width: 1253,
+    src: "/hitendra-portrait.webp",
+    width: 666,
     height: 832,
     alt: "Portrait of Hitendra Malviya",
+  },
+  /** 1200×630 image for link previews (Open Graph, Twitter) and JSON-LD. */
+  socialImage: {
+    src: "/og-image.jpg",
+    width: 1200,
+    height: 630,
+    alt: "Hitendra Malviya",
   },
 } as const;
 

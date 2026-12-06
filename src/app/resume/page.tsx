@@ -80,7 +80,7 @@ export default function ResumePage() {
             width={128}
             height={128}
             priority
-            className="size-28 shrink-0 self-center rounded-full object-cover ring-2 ring-accent ring-offset-2 ring-offset-surface"
+            className="size-28 shrink-0 self-center rounded-full object-cover object-[50%_18%] ring-2 ring-accent ring-offset-2 ring-offset-surface"
           />
           <div className="min-w-0 flex-1">
             <h1 className="font-display text-[34px] leading-none tracking-tight">

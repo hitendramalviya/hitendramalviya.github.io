@@ -54,4 +54,5 @@ The deployed artifact is the committed `docs/` directory, which must contain
 `npm run deploy` and commit `docs/` separately from source changes.
 
 Static images live in `public/` and are referenced with root-absolute paths
-(`/hitendra.png`).
+(`/hitendra-portrait.webp` for the hero and resume, `/og-image.jpg`
+for link previews).

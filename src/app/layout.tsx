@@ -39,13 +39,19 @@ export const metadata: Metadata = {
     siteName: person.name,
     images: [
       {
-        url: site.portrait.src,
-        width: site.portrait.width,
-        height: site.portrait.height,
-        alt: person.name,
+        url: site.socialImage.src,
+        width: site.socialImage.width,
+        height: site.socialImage.height,
+        alt: site.socialImage.alt,
       },
     ],
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: seo.title,
+    description: seo.ogDescription,
+    images: [site.socialImage.src],
   },
 };
 

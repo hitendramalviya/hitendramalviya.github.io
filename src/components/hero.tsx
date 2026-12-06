@@ -44,7 +44,7 @@ export function Hero() {
             </div>
           </div>
 
-          <figure className="relative mx-auto w-full max-w-md lg:max-w-none">
+          <figure className="relative mx-auto w-full max-w-sm lg:max-w-md">
             <div
               aria-hidden="true"
               className="absolute inset-0 translate-x-3 translate-y-3 border border-accent"
@@ -55,7 +55,8 @@ export function Hero() {
               width={site.portrait.width}
               height={site.portrait.height}
               priority
-              className="relative w-full bg-sunken object-cover"
+              sizes="(min-width: 1024px) 28rem, 24rem"
+              className="relative h-auto w-full bg-sunken"
             />
           </figure>
         </div>
