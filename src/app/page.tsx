@@ -12,9 +12,9 @@ const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Hitendra Malviya",
-  jobTitle: "Technical Director & Frontend Architect",
+  jobTitle: "Technical Director & GenAI Solution Architect",
   description:
-    "Frontend architect and engineering leader with 15+ years of experience scaling enterprise web platforms with React and Next.js — defining UI architecture strategy, mentoring engineers, and driving AI-native development.",
+    "GenAI solution architect and engineering leader with 15+ years of experience building enterprise platforms — designing end-to-end AI solutions, leading engineering teams, and driving AI-native delivery.",
   url: "https://hitendramalviya.com",
   image: "https://hitendramalviya.com/hitendra.png",
   worksFor: {
@@ -27,6 +27,8 @@ const personJsonLd = {
     "https://www.instagram.com/procodinghq/",
   ],
   knowsAbout: [
+    "Generative AI Solution Architecture",
+    "Solution Architecture",
     "Frontend Architecture",
     "JavaScript",
     "TypeScript",

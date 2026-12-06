@@ -16,13 +16,12 @@ export function Contact() {
         />
         <div className="relative">
           <h2 className="mx-auto max-w-2xl font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-            Looking for an engineering leader to scale your next-gen web
-            platform?
+            Planning a GenAI solution that has to work in production?
           </h2>
           <p className="mx-auto mt-4 max-w-xl leading-relaxed text-soft">
-            I&rsquo;m always open to conversations about frontend architecture,
-            engineering leadership, and what AI-native development can do for
-            your organization. Let&rsquo;s talk.
+            I&rsquo;m always open to conversations about GenAI solution
+            architecture, agentic AI, engineering leadership, and what
+            AI-native delivery can do for your organization. Let&rsquo;s talk.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <a

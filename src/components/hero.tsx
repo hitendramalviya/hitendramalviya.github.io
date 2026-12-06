@@ -8,10 +8,10 @@ import {
 } from "./icons";
 
 const stats = [
-  { value: "15+", label: "Years engineering for the web" },
+  { value: "15+", label: "Years building enterprise software" },
   { value: "6", label: "Companies — startup to global enterprise" },
   { value: "10+", label: "Years leading and mentoring engineering teams" },
-  { value: "AI-first", label: "Agentic workflows embedded in delivery" },
+  { value: "GenAI", label: "Solutions architected from strategy to production" },
 ];
 
 const socials = [
@@ -63,18 +63,18 @@ export function Hero() {
               </span>
             </div>
             <h1 className="mt-6 font-display text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-5xl lg:text-[3.4rem]">
-              Architecting{" "}
+              Technical Director turning{" "}
               <span className="bg-gradient-to-r from-accent-soft to-glow bg-clip-text text-transparent">
-                scalable frontend platforms
+                GenAI
               </span>{" "}
-              for global enterprises.
+              into enterprise-grade products.
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-soft">
-              I&rsquo;m Hitendra Malviya — frontend architect and engineering
-              leader with 15+ years building for the web. I define UI
-              architecture strategy, lead cross-functional engineering teams,
-              and embed AI-driven workflows that ship enterprise products faster
-              — with quality that holds at scale.
+              I&rsquo;m Hitendra Malviya — a customer-facing solution architect
+              and engineering leader with 15+ years building enterprise
+              platforms. I lead engineering teams and architect GenAI and
+              agentic AI solutions that are secure, scalable and built to run
+              in production.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <a

@@ -16,16 +16,19 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://hitendramalviya.com"),
-  title: "Hitendra Malviya — Frontend Architect & Engineering Leader",
+  title: "Hitendra Malviya — Technical Director & GenAI Solution Architect",
   description:
-    "Frontend architect and Technical Director with 15+ years scaling enterprise web platforms — UI architecture strategy, React and Next.js, AI-driven engineering, and mentorship.",
+    "GenAI solution architect and Technical Director with 15+ years building enterprise platforms — end-to-end AI solution architecture, agentic workflows, and engineering leadership.",
   alternates: { canonical: "/" },
   authors: [{ name: "Hitendra Malviya", url: "https://hitendramalviya.com" }],
   creator: "Hitendra Malviya",
   keywords: [
     "Hitendra Malviya",
-    "Frontend Architect",
+    "GenAI Solution Architect",
+    "AI Solution Architecture",
+    "Agentic AI",
     "Technical Director",
+    "Frontend Architect",
     "Engineering Leader",
     "UI Architecture",
     "JavaScript",
@@ -44,9 +47,9 @@ export const metadata: Metadata = {
   // verification: { google: "<Search Console HTML-tag token>" } — only needed if
   // verifying via meta tag instead of a DNS TXT record.
   openGraph: {
-    title: "Hitendra Malviya — Frontend Architect & Engineering Leader",
+    title: "Hitendra Malviya — Technical Director & GenAI Solution Architect",
     description:
-      "15+ years architecting scalable frontend platforms for global enterprises — React, Next.js, AI-driven engineering, and mentorship.",
+      "Technical Director turning GenAI into enterprise-grade products — 15+ years of solution architecture and engineering leadership.",
     url: "https://hitendramalviya.com",
     siteName: "Hitendra Malviya",
     images: [
