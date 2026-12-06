@@ -18,7 +18,8 @@ export function Hero() {
         <div className="grid items-center gap-12 lg:grid-cols-[1.45fr_1fr] lg:gap-16">
           <div>
             <p className="text-xs font-semibold tracking-[0.16em] text-accent-ink uppercase">
-              {person.currentRole} · {person.employer} · {person.location}
+              {person.name} · {person.currentRole}, {person.employer} ·{" "}
+              {person.location}
             </p>
             <h1
               id="hero-heading"

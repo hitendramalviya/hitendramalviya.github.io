@@ -101,9 +101,9 @@ export function socialLink(network: SocialNetwork): SocialLink {
 export const seo = {
   title: "Hitendra Malviya — Technical Director & GenAI Solution Architect",
   description:
-    "GenAI solution architect and Technical Director with 15+ years building enterprise platforms — end-to-end AI solution architecture, agentic workflows, and engineering leadership.",
+    "I design enterprise AI and lead the teams that ship it. 15+ years across telecom and enterprise software, now focused on GenAI and agentic AI.",
   ogDescription:
-    "Technical Director turning GenAI into enterprise-grade products — 15+ years of solution architecture and engineering leadership.",
+    "I design enterprise AI and lead the teams that ship it. 15+ years across telecom and enterprise software, now focused on GenAI and agentic AI.",
   keywords: [
     "Hitendra Malviya",
     "GenAI Solution Architect",
@@ -122,7 +122,7 @@ export const seo = {
     "Mentorship",
   ],
   personDescription:
-    "GenAI solution architect and engineering leader with 15+ years of experience building enterprise platforms — designing end-to-end AI solutions, leading engineering teams, and driving AI-native delivery.",
+    "I design enterprise AI and lead the teams that ship it. 15+ years across telecom and enterprise software, now focused on GenAI and agentic AI.",
   knowsAbout: [
     "Generative AI Solution Architecture",
     "Solution Architecture",
@@ -142,12 +142,12 @@ export const seo = {
 
 export const hero = {
   headline: {
-    before: "Technical Director turning",
-    emphasis: "GenAI",
-    after: "into enterprise-grade products.",
+    before: "I design",
+    emphasis: "enterprise AI",
+    after: "and lead the teams that ship it.",
   },
   intro:
-    "I’m Hitendra Malviya — a customer-facing solution architect and engineering leader with 15+ years building enterprise platforms. I lead engineering teams and architect GenAI and agentic AI solutions that are secure, scalable and built to run in production.",
+    "15+ years across telecom and enterprise software, now focused on GenAI and agentic AI at Comviva.",
   stats: [
     { value: "15+", label: "Years building enterprise software" },
     { value: "6", label: "Companies — startup to global enterprise" },
