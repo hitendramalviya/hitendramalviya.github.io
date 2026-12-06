@@ -20,8 +20,8 @@ export function Contact() {
           </h2>
           <p className="mx-auto mt-4 max-w-xl leading-relaxed text-soft">
             I&rsquo;m always open to conversations about GenAI solution
-            architecture, agentic AI, engineering leadership, and what
-            AI-native delivery can do for your organization. Let&rsquo;s talk.
+            architecture, agentic AI, engineering leadership, and what AI-native
+            delivery can do for your organization. Let&rsquo;s talk.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <a

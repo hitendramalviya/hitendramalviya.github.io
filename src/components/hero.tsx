@@ -11,7 +11,10 @@ const stats = [
   { value: "15+", label: "Years building enterprise software" },
   { value: "6", label: "Companies — startup to global enterprise" },
   { value: "10+", label: "Years leading and mentoring engineering teams" },
-  { value: "GenAI", label: "Solutions architected from strategy to production" },
+  {
+    value: "GenAI",
+    label: "Solutions architected from strategy to production",
+  },
 ];
 
 const socials = [
@@ -36,11 +39,11 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden px-4 pb-16 pt-32 sm:pt-36"
+      className="relative overflow-hidden px-4 pt-32 pb-16 sm:pt-36"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(148,163,184,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.06)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(ellipse_at_top,black_25%,transparent_70%)]"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(148,163,184,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.06)_1px,transparent_1px)] [mask-image:radial-gradient(ellipse_at_top,black_25%,transparent_70%)] bg-[size:56px_56px]"
       />
       <div
         aria-hidden="true"
@@ -62,7 +65,7 @@ export function Hero() {
                 Bengaluru, India
               </span>
             </div>
-            <h1 className="mt-6 font-display text-4xl font-bold leading-[1.08] tracking-tight text-ink sm:text-5xl lg:text-[3.4rem]">
+            <h1 className="mt-6 font-display text-4xl leading-[1.08] font-bold tracking-tight text-ink sm:text-5xl lg:text-[3.4rem]">
               Technical Director turning{" "}
               <span className="bg-gradient-to-r from-accent-soft to-glow bg-clip-text text-transparent">
                 GenAI
@@ -73,8 +76,8 @@ export function Hero() {
               I&rsquo;m Hitendra Malviya — a customer-facing solution architect
               and engineering leader with 15+ years building enterprise
               platforms. I lead engineering teams and architect GenAI and
-              agentic AI solutions that are secure, scalable and built to run
-              in production.
+              agentic AI solutions that are secure, scalable and built to run in
+              production.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <a

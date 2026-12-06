@@ -20,16 +20,28 @@ export const metadata: Metadata = {
 };
 
 const contact = [
-  { Icon: MailIcon, label: "hitendramalviya@gmail.com", href: "mailto:hitendramalviya@gmail.com" },
+  {
+    Icon: MailIcon,
+    label: "hitendramalviya@gmail.com",
+    href: "mailto:hitendramalviya@gmail.com",
+  },
   { Icon: PhoneIcon, label: "+91 90392 36569", href: "tel:+919039236569" },
   { Icon: MapPinIcon, label: "Bengaluru, India" },
-  { Icon: GlobeIcon, label: "hitendramalviya.com", href: "https://hitendramalviya.com" },
+  {
+    Icon: GlobeIcon,
+    label: "hitendramalviya.com",
+    href: "https://hitendramalviya.com",
+  },
   {
     Icon: LinkedInIcon,
     label: "in/hitendra-malviya-38398918",
     href: "https://www.linkedin.com/in/hitendra-malviya-38398918/",
   },
-  { Icon: GitHubIcon, label: "github.com/hitendramalviya", href: "https://github.com/hitendramalviya" },
+  {
+    Icon: GitHubIcon,
+    label: "github.com/hitendramalviya",
+    href: "https://github.com/hitendramalviya",
+  },
 ];
 
 const experience = [
@@ -68,10 +80,26 @@ const experience = [
 ];
 
 const earlierRoles = [
-  { role: "Senior Application Developer", company: "DynaCommerce", period: "2017 — 2019" },
-  { role: "Associate Tech Lead", company: "Mialo Technologies", period: "2016 — 2017" },
-  { role: "Development Engineer", company: "Kongsberg Digital", period: "2013 — 2016" },
-  { role: "Software Engineer", company: "Fitwell Corporation", period: "2010 — 2013" },
+  {
+    role: "Senior Application Developer",
+    company: "DynaCommerce",
+    period: "2017 — 2019",
+  },
+  {
+    role: "Associate Tech Lead",
+    company: "Mialo Technologies",
+    period: "2016 — 2017",
+  },
+  {
+    role: "Development Engineer",
+    company: "Kongsberg Digital",
+    period: "2013 — 2016",
+  },
+  {
+    role: "Software Engineer",
+    company: "Fitwell Corporation",
+    period: "2010 — 2013",
+  },
 ];
 
 const skills = [
@@ -108,8 +136,11 @@ const interests = [
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
   return (
-    <h2 className="flex items-center gap-2 font-display text-[14px] font-bold uppercase tracking-[0.14em] text-paper-ink">
-      <span aria-hidden="true" className="h-4 w-1 rounded-full bg-gradient-to-b from-accent to-glow" />
+    <h2 className="flex items-center gap-2 font-display text-[14px] font-bold tracking-[0.14em] text-paper-ink uppercase">
+      <span
+        aria-hidden="true"
+        className="h-4 w-1 rounded-full bg-gradient-to-b from-accent to-glow"
+      />
       {children}
     </h2>
   );
@@ -129,11 +160,14 @@ export default function ResumePage() {
         <PrintButton />
       </div>
 
-      <article className="mx-auto w-full max-w-[210mm] bg-paper text-paper-ink shadow-2xl [print-color-adjust:exact] [-webkit-print-color-adjust:exact] print:max-w-none print:shadow-none">
-        <div aria-hidden="true" className="h-1.5 bg-gradient-to-r from-accent via-accent-soft to-glow" />
+      <article className="mx-auto w-full max-w-[210mm] bg-paper text-paper-ink shadow-2xl [-webkit-print-color-adjust:exact] [print-color-adjust:exact] print:max-w-none print:shadow-none">
+        <div
+          aria-hidden="true"
+          className="h-1.5 bg-gradient-to-r from-accent via-accent-soft to-glow"
+        />
 
         {/* Header */}
-        <header className="flex flex-col gap-6 px-9 pb-3 pt-6 sm:flex-row sm:items-center print:flex-row print:items-center">
+        <header className="flex flex-col gap-6 px-9 pt-6 pb-3 sm:flex-row sm:items-center print:flex-row print:items-center">
           <div className="shrink-0 self-center rounded-full bg-gradient-to-br from-accent to-glow p-[3px]">
             <Image
               src="/hitendra.png"
@@ -145,17 +179,18 @@ export default function ResumePage() {
             />
           </div>
           <div className="min-w-0 flex-1">
-            <h1 className="font-display text-[34px] font-bold leading-none tracking-tight">
+            <h1 className="font-display text-[34px] leading-none font-bold tracking-tight">
               Hitendra Malviya
             </h1>
-            <p className="mt-2 text-[12.5px] font-semibold uppercase tracking-[0.12em] text-accent">
-              Frontend Architect · Engineering Leader · JavaScript &amp; React Mentor
+            <p className="mt-2 text-[12.5px] font-semibold tracking-[0.12em] text-accent uppercase">
+              Frontend Architect · Engineering Leader · JavaScript &amp; React
+              Mentor
             </p>
             <p className="mt-3 max-w-[120mm] text-[11px] leading-relaxed text-paper-soft">
-              Frontend architect and JavaScript specialist with 15+ years of experience
-              building scalable, maintainable web platforms. I lead engineering
-              organizations, mentor developers, and apply Generative AI to make
-              frontend development faster and more enjoyable.
+              Frontend architect and JavaScript specialist with 15+ years of
+              experience building scalable, maintainable web platforms. I lead
+              engineering organizations, mentor developers, and apply Generative
+              AI to make frontend development faster and more enjoyable.
             </p>
           </div>
           <ul className="shrink-0 space-y-2 text-[10px] text-paper-soft sm:max-w-[54mm] print:max-w-[54mm]">
@@ -177,25 +212,33 @@ export default function ResumePage() {
         <div aria-hidden="true" className="mx-9 border-t border-paper-edge" />
 
         {/* Body */}
-        <div className="grid gap-x-9 gap-y-7 px-9 pb-4 pt-3 md:grid-cols-[1.55fr_1fr] print:grid-cols-[1.55fr_1fr]">
+        <div className="grid gap-x-9 gap-y-7 px-9 pt-3 pb-4 md:grid-cols-[1.55fr_1fr] print:grid-cols-[1.55fr_1fr]">
           {/* Main column */}
           <section aria-label="Work experience">
             <SectionTitle>Work Experience</SectionTitle>
             <div className="mt-3 space-y-4">
               {experience.map((job) => (
                 <article key={`${job.role}-${job.company}`}>
-                  <h3 className="font-display text-[13.5px] font-bold leading-snug">
+                  <h3 className="font-display text-[13.5px] leading-snug font-bold">
                     {job.role}
                   </h3>
-                  <p className="text-[11.5px] font-semibold text-accent">{job.company}</p>
-                  <p className="mt-0.5 flex justify-between gap-3 text-[10px] italic text-paper-faint">
+                  <p className="text-[11.5px] font-semibold text-accent">
+                    {job.company}
+                  </p>
+                  <p className="mt-0.5 flex justify-between gap-3 text-[10px] text-paper-faint italic">
                     <span>{job.period}</span>
                     <span>{job.location}</span>
                   </p>
                   <ul className="mt-2 space-y-1.5">
                     {job.points.map((point) => (
-                      <li key={point} className="flex gap-2 text-[10.5px] leading-relaxed text-paper-soft">
-                        <span aria-hidden="true" className="mt-[6px] size-1 shrink-0 rounded-full bg-accent" />
+                      <li
+                        key={point}
+                        className="flex gap-2 text-[10.5px] leading-relaxed text-paper-soft"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className="mt-[6px] size-1 shrink-0 rounded-full bg-accent"
+                        />
                         {point}
                       </li>
                     ))}
@@ -204,7 +247,7 @@ export default function ResumePage() {
               ))}
             </div>
 
-            <h3 className="mt-4 font-display text-[11.5px] font-bold uppercase tracking-[0.1em] text-paper-faint">
+            <h3 className="mt-4 font-display text-[11.5px] font-bold tracking-[0.1em] text-paper-faint uppercase">
               Earlier Roles
             </h3>
             <ul className="mt-2 space-y-1.5">
@@ -214,11 +257,15 @@ export default function ResumePage() {
                   className="flex items-baseline justify-between gap-3 text-[10.5px] text-paper-soft"
                 >
                   <span>
-                    <span className="font-semibold text-paper-ink">{job.role}</span>
+                    <span className="font-semibold text-paper-ink">
+                      {job.role}
+                    </span>
                     {" — "}
                     {job.company}
                   </span>
-                  <span className="shrink-0 text-[10px] italic text-paper-faint">{job.period}</span>
+                  <span className="shrink-0 text-[10px] text-paper-faint italic">
+                    {job.period}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -227,8 +274,14 @@ export default function ResumePage() {
               <SectionTitle>Leadership &amp; Community</SectionTitle>
               <ul className="mt-3 space-y-2">
                 {community.map((item) => (
-                  <li key={item} className="flex gap-2 text-[10.5px] leading-relaxed text-paper-soft">
-                    <span aria-hidden="true" className="mt-[6px] size-1 shrink-0 rounded-full bg-glow" />
+                  <li
+                    key={item}
+                    className="flex gap-2 text-[10.5px] leading-relaxed text-paper-soft"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="mt-[6px] size-1 shrink-0 rounded-full bg-glow"
+                    />
                     {item}
                   </li>
                 ))}
@@ -254,23 +307,25 @@ export default function ResumePage() {
 
             <section aria-label="Education">
               <SectionTitle>Education</SectionTitle>
-              <p className="mt-4 text-[11.5px] font-semibold leading-snug">
+              <p className="mt-4 text-[11.5px] leading-snug font-semibold">
                 B.E. — Electronics &amp; Communication
               </p>
               <p className="mt-0.5 text-[10.5px] text-paper-soft">
                 Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal
               </p>
-              <p className="text-[10px] italic text-paper-faint">2003 — 2007</p>
+              <p className="text-[10px] text-paper-faint italic">2003 — 2007</p>
             </section>
 
             <section aria-label="Languages">
               <SectionTitle>Languages</SectionTitle>
               <ul className="mt-4 space-y-1.5 text-[10.5px] text-paper-soft">
                 <li>
-                  <span className="font-semibold text-paper-ink">English</span> — Professional working
+                  <span className="font-semibold text-paper-ink">English</span>{" "}
+                  — Professional working
                 </li>
                 <li>
-                  <span className="font-semibold text-paper-ink">Hindi</span> — Full professional
+                  <span className="font-semibold text-paper-ink">Hindi</span> —
+                  Full professional
                 </li>
               </ul>
             </section>

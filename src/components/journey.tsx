@@ -56,7 +56,7 @@ export function Journey() {
             <li key={`${item.company}-${item.period}`} className="relative">
               <span
                 aria-hidden="true"
-                className={`absolute -left-8 top-1.5 ml-px size-3.5 -translate-x-1/2 rounded-full sm:-left-10 ${
+                className={`absolute top-1.5 -left-8 ml-px size-3.5 -translate-x-1/2 rounded-full sm:-left-10 ${
                   item.now
                     ? "bg-gradient-to-br from-accent to-glow ring-4 ring-accent/25"
                     : "border-2 border-faint bg-base"
@@ -67,7 +67,7 @@ export function Journey() {
                   {item.role}
                 </h3>
                 {item.now && (
-                  <span className="rounded-full bg-accent/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-glow">
+                  <span className="rounded-full bg-accent/15 px-3 py-1 text-xs font-semibold tracking-wider text-glow uppercase">
                     Now
                   </span>
                 )}

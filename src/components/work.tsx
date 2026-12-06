@@ -48,13 +48,13 @@ export function Work() {
                 <h3 className="font-display text-lg font-semibold text-ink sm:text-xl">
                   {cs.title}
                 </h3>
-                <span className="rounded-full bg-accent/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-glow">
+                <span className="rounded-full bg-accent/15 px-3 py-1 text-xs font-semibold tracking-wider text-glow uppercase">
                   {cs.tag}
                 </span>
               </div>
               <div className="grid gap-px bg-edge md:grid-cols-3">
                 <div className="bg-surface p-6 sm:p-7">
-                  <h4 className="text-xs font-semibold uppercase tracking-[0.18em] text-faint">
+                  <h4 className="text-xs font-semibold tracking-[0.18em] text-faint uppercase">
                     Challenge
                   </h4>
                   <p className="mt-3 text-sm leading-relaxed text-soft">
@@ -62,7 +62,7 @@ export function Work() {
                   </p>
                 </div>
                 <div className="bg-surface p-6 sm:p-7">
-                  <h4 className="text-xs font-semibold uppercase tracking-[0.18em] text-faint">
+                  <h4 className="text-xs font-semibold tracking-[0.18em] text-faint uppercase">
                     Architectural approach
                   </h4>
                   <p className="mt-3 text-sm leading-relaxed text-soft">
@@ -70,7 +70,7 @@ export function Work() {
                   </p>
                 </div>
                 <div className="bg-surface p-6 sm:p-7">
-                  <h4 className="text-xs font-semibold uppercase tracking-[0.18em] text-faint">
+                  <h4 className="text-xs font-semibold tracking-[0.18em] text-faint uppercase">
                     Impact
                   </h4>
                   <ul className="mt-3 space-y-2.5">

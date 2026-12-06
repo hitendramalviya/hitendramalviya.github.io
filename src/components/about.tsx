@@ -24,8 +24,8 @@ export function About() {
               As Technical Director at Comviva, I own the frontend architecture
               strategy for large-scale enterprise platforms — scalable
               application structures, governance, and the engineering standards
-              that keep multiple cross-functional teams shipping consistently
-              on React and Next.js.
+              that keep multiple cross-functional teams shipping consistently on
+              React and Next.js.
             </p>
             <p>
               My path spans 15+ years and every major shift in the web&rsquo;s
@@ -47,7 +47,10 @@ export function About() {
             </h3>
             <ul className="mt-5 space-y-4">
               {impact.map((item) => (
-                <li key={item} className="flex gap-3 text-sm leading-relaxed text-soft">
+                <li
+                  key={item}
+                  className="flex gap-3 text-sm leading-relaxed text-soft"
+                >
                   <CheckIcon className="mt-0.5 size-4 shrink-0 text-glow" />
                   {item}
                 </li>

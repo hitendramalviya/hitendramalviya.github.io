@@ -53,7 +53,12 @@ export const metadata: Metadata = {
     url: "https://hitendramalviya.com",
     siteName: "Hitendra Malviya",
     images: [
-      { url: "/hitendra.png", width: 1253, height: 832, alt: "Hitendra Malviya" },
+      {
+        url: "/hitendra.png",
+        width: 1253,
+        height: 832,
+        alt: "Hitendra Malviya",
+      },
     ],
     type: "website",
   },

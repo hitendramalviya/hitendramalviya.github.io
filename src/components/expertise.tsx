@@ -30,13 +30,24 @@ const areas = [
     Icon: LayersIcon,
     title: "Architecture Practices",
     body: "Scalable application structures, deliberate state management, server-side rendering, and performance treated as a budget — not an afterthought.",
-    tags: ["SSR / ISR", "State management", "Micro-frontend patterns", "Web performance", "Security"],
+    tags: [
+      "SSR / ISR",
+      "State management",
+      "Micro-frontend patterns",
+      "Web performance",
+      "Security",
+    ],
   },
   {
     Icon: ComponentIcon,
     title: "Design Systems & Styling",
     body: "Token-driven design systems and component architectures that keep large products visually consistent without slowing teams down.",
-    tags: ["Tailwind CSS", "Design tokens", "Component-driven UI", "Accessibility"],
+    tags: [
+      "Tailwind CSS",
+      "Design tokens",
+      "Component-driven UI",
+      "Accessibility",
+    ],
   },
   {
     Icon: WrenchIcon,
