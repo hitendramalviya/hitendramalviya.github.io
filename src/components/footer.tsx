@@ -9,7 +9,7 @@ export function Footer() {
             href="https://github.com/hitendramalviya/hitendramalviya.github.io"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-soft underline-offset-4 transition-colors duration-200 hover:text-amber hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ember"
+            className="text-soft underline-offset-4 transition-colors duration-200 hover:text-glow hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             GitHub Pages
           </a>
