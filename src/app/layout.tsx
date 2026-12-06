@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
+import { person, seo, site } from "@/content/profile";
 import "./globals.css";
 
 const inter = Inter({
@@ -15,30 +16,13 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hitendramalviya.com"),
-  title: "Hitendra Malviya — Technical Director & GenAI Solution Architect",
-  description:
-    "GenAI solution architect and Technical Director with 15+ years building enterprise platforms — end-to-end AI solution architecture, agentic workflows, and engineering leadership.",
+  metadataBase: new URL(site.url),
+  title: seo.title,
+  description: seo.description,
   alternates: { canonical: "/" },
-  authors: [{ name: "Hitendra Malviya", url: "https://hitendramalviya.com" }],
-  creator: "Hitendra Malviya",
-  keywords: [
-    "Hitendra Malviya",
-    "GenAI Solution Architect",
-    "AI Solution Architecture",
-    "Agentic AI",
-    "Technical Director",
-    "Frontend Architect",
-    "Engineering Leader",
-    "UI Architecture",
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Next.js",
-    "Node.js",
-    "AI-driven Development",
-    "Mentorship",
-  ],
+  authors: [{ name: person.name, url: site.url }],
+  creator: person.name,
+  keywords: [...seo.keywords],
   robots: {
     index: true,
     follow: true,
@@ -47,17 +31,16 @@ export const metadata: Metadata = {
   // verification: { google: "<Search Console HTML-tag token>" } — only needed if
   // verifying via meta tag instead of a DNS TXT record.
   openGraph: {
-    title: "Hitendra Malviya — Technical Director & GenAI Solution Architect",
-    description:
-      "Technical Director turning GenAI into enterprise-grade products — 15+ years of solution architecture and engineering leadership.",
-    url: "https://hitendramalviya.com",
-    siteName: "Hitendra Malviya",
+    title: seo.title,
+    description: seo.ogDescription,
+    url: site.url,
+    siteName: person.name,
     images: [
       {
-        url: "/hitendra.png",
-        width: 1253,
-        height: 832,
-        alt: "Hitendra Malviya",
+        url: site.portrait.src,
+        width: site.portrait.width,
+        height: site.portrait.height,
+        alt: person.name,
       },
     ],
     type: "website",

@@ -7,40 +7,19 @@ import { Journey } from "@/components/journey";
 import { Leadership } from "@/components/leadership";
 import { Nav } from "@/components/nav";
 import { Work } from "@/components/work";
+import { person, seo, site, socials } from "@/content/profile";
 
 const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Hitendra Malviya",
-  jobTitle: "Technical Director & GenAI Solution Architect",
-  description:
-    "GenAI solution architect and engineering leader with 15+ years of experience building enterprise platforms — designing end-to-end AI solutions, leading engineering teams, and driving AI-native delivery.",
-  url: "https://hitendramalviya.com",
-  image: "https://hitendramalviya.com/hitendra.png",
-  worksFor: {
-    "@type": "Organization",
-    name: "Comviva",
-  },
-  sameAs: [
-    "https://www.linkedin.com/in/hitendra-malviya-38398918/",
-    "https://github.com/hitendramalviya",
-    "https://www.instagram.com/procodinghq/",
-  ],
-  knowsAbout: [
-    "Generative AI Solution Architecture",
-    "Solution Architecture",
-    "Frontend Architecture",
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Next.js",
-    "Node.js",
-    "Design Systems",
-    "Web Performance",
-    "Engineering Leadership",
-    "Generative AI",
-    "Agentic AI Development",
-  ],
+  name: person.name,
+  jobTitle: person.jobTitle,
+  description: seo.personDescription,
+  url: site.url,
+  image: new URL(site.portrait.src, site.url).toString(),
+  worksFor: { "@type": "Organization", name: person.employer },
+  sameAs: socials.map((s) => s.href),
+  knowsAbout: seo.knowsAbout,
 };
 
 export default function Home() {
