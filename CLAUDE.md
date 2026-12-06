@@ -1,56 +1,57 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Guidance for Claude Code when working in this repository.
 
 ## Overview
 
-Single-page personal brand site for Hitendra Malviya (hitendramalviya.com). Built with
-Next.js 16 App Router, React 19, and Tailwind CSS v4, statically exported and served via
-GitHub Pages. No UI component library — plain JSX + Tailwind utilities and inline SVG
-icons.
+Single-page personal site for Hitendra Malviya (hitendramalviya.com), positioned
+around GenAI solution architecture and engineering leadership. Next.js 16 App
+Router, React 19, TypeScript, Tailwind CSS v4, statically exported and served by
+GitHub Pages from the committed `docs/` directory. No UI library: plain JSX,
+Tailwind utilities and inline SVG icons.
 
 ## Commands
 
 ```bash
-npm run dev      # local dev server at http://localhost:3000
-npm run build    # static export -> ./out (output: "export" in next.config.ts)
-npm run lint     # eslint . (flat config in eslint.config.mjs; Next 16 removed `next lint`)
-npm run deploy   # build + refresh docs/ (re-creates CNAME and .nojekyll)
+npm run dev           # dev server at http://localhost:3000
+npm run check         # format:check + lint + typecheck + build (same as CI)
+npm run format        # Prettier with Tailwind class sorting
+npm run deploy        # build + refresh docs/ (re-creates CNAME and .nojekyll)
 ```
 
-There are no tests.
+There are no tests. CI (.github/workflows/ci.yml) runs `format:check`, `lint`,
+`typecheck` and `build` on pull requests.
 
 ## Architecture
 
-- `src/app/page.tsx` composes the whole site from section components in
-  `src/components/`: `nav` (floating anchor nav), `hero` (split layout + stat strip),
-  `about` (executive summary + leadership impact), `expertise` (bento grid),
-  `work` (case studies: challenge/approach/impact), `leadership` (mentorship &
-  governance pillars), `journey` (career timeline), `contact`, `footer`, plus shared
-  `section-heading` and `icons` (inline SVG set — Lucide-style line icons and Simple
-  Icons brand paths; no icon dependency). All copy and social links are hardcoded in
-  these components — there is no CMS, data layer, or routing beyond this single page.
-- Everything is a server component; the page ships no client-side interactivity
-  (anchor links are native).
-- Design tokens live in `src/app/globals.css` as Tailwind v4 `@theme inline` variables
-  (`--color-base/surface/raised/edge/ink/soft/faint/accent/accent-soft/glow`,
-  `--font-sans`, `--font-display`) — there is no `tailwind.config.ts` (Tailwind v4 is
-  CSS-configured). The palette is midnight navy with an electric-blue (`accent`) /
-  sky-cyan (`glow`) accent pair. Use these token utilities (`bg-surface`, `text-soft`,
-  `text-glow`, `bg-accent`, `font-display`, …) rather than raw hex values or stock
-  Tailwind palette colors.
-- `src/app/layout.tsx` loads Inter (`--font-inter`) and Space Grotesk
-  (`--font-space-grotesk`) via `next/font/google` and defines site metadata/OG tags.
-- Path alias `@/*` -> `./src/*` (tsconfig).
+- **Content**: `src/content/profile.ts` holds every piece of copy, link and
+  profile fact, typed per section. Components, metadata (`app/layout.tsx`),
+  JSON-LD (`app/page.tsx`) and `/resume` read from it. Never hardcode copy in
+  components. Do not invent achievements or metrics; use `[placeholder]` text
+  when a fact is missing.
+- **Sections**: `src/components/*.tsx` (`nav`, `hero`, `about`, `expertise`,
+  `work`, `leadership`, `journey`, `contact`, `footer`), composed in
+  `app/page.tsx`. All are server components; only `resume/print-button.tsx` is
+  a client component.
+- **Primitives**: `src/components/ui/`: `Container`, `Section` (numbered
+  eyebrow + serif title), `ButtonLink` / `buttonClasses` (variants: primary,
+  secondary, inverse, inverse-outline), `Tag` / `TagList`. Reuse them instead
+  of re-writing class strings. `components/social-links.tsx` renders the
+  social icons from the content module.
+- **Design tokens**: `src/app/globals.css` `@theme`, the "Ink & Saffron"
+  palette (`canvas`, `surface`, `sunken`, `line`, `ink`, `ink-soft`,
+  `ink-muted`, `accent`, `accent-ink`, `accent-wash`, `on-ink*`). `accent` is
+  only for large text and decoration; use `accent-ink` for small text. Fonts:
+  Fraunces (`font-display`) and Inter (`font-sans`). Avoid template tropes:
+  gradient text, glow or blur blobs, grid backgrounds.
+- Path alias `@/*` points to `./src/*`.
 
 ## Deployment
 
-`output: "export"` produces a static site in `out/` (with `images.unoptimized: true`
-since the export has no image optimizer). The deployed artifact is the committed
-`docs/` directory (GitHub Pages source), which must contain `CNAME`
-(hitendramalviya.com) and `.nojekyll`. After any change, run `npm run deploy` — it
-rebuilds and regenerates `docs/` including both files, then commit the refreshed
-`docs/`.
+`output: "export"` writes the static site to `out/` (`images.unoptimized: true`).
+The deployed artifact is the committed `docs/` directory, which must contain
+`CNAME` (hitendramalviya.com) and `.nojekyll`. After any change run
+`npm run deploy` and commit `docs/` separately from source changes.
 
-Static images (e.g. `me.jpg`) are referenced with root-absolute paths like `/me.jpg`
-and live in `public/`.
+Static images live in `public/` and are referenced with root-absolute paths
+(`/hitendra.png`).
