@@ -21,7 +21,6 @@ export interface Stat {
 }
 
 export interface ExpertiseArea {
-  icon: "bot" | "code" | "layers" | "component" | "wrench";
   title: string;
   body: string;
   tags: readonly string[];
@@ -37,7 +36,6 @@ export interface CaseStudy {
 }
 
 export interface LeadershipPillar {
-  icon: "graduation-cap" | "shield-check" | "users" | "target";
   title: string;
   body: string;
 }
@@ -184,7 +182,6 @@ export const expertise = {
   title: "Depth where it compounds",
   areas: [
     {
-      icon: "bot",
       title: "AI-Driven Engineering",
       body: "Embedding generative AI into the frontend lifecycle: agentic coding workflows, AI-assisted reviews, routine-task automation — and the governance to adopt all of it safely across an organization.",
       tags: [
@@ -196,13 +193,11 @@ export const expertise = {
       featured: true,
     },
     {
-      icon: "code",
       title: "Frameworks & Core Ecosystems",
       body: "Enterprise React and Next.js at scale, built on JavaScript and TypeScript fundamentals that predate the frameworks.",
       tags: ["React", "Next.js", "TypeScript", "Node.js"],
     },
     {
-      icon: "layers",
       title: "Architecture Practices",
       body: "Scalable application structures, deliberate state management, server-side rendering, and performance treated as a budget — not an afterthought.",
       tags: [
@@ -214,7 +209,6 @@ export const expertise = {
       ],
     },
     {
-      icon: "component",
       title: "Design Systems & Styling",
       body: "Token-driven design systems and component architectures that keep large products visually consistent without slowing teams down.",
       tags: [
@@ -225,7 +219,6 @@ export const expertise = {
       ],
     },
     {
-      icon: "wrench",
       title: "Build, Tooling & Delivery",
       body: "The pipeline as a product: fast builds, automated review gates, and CI/CD that makes quality the default path.",
       tags: ["Monorepos", "Webpack / Vite", "CI/CD", "Review automation"],
@@ -271,22 +264,18 @@ export const leadership = {
   title: "Multiplying engineers, not just shipping code",
   pillars: [
     {
-      icon: "graduation-cap",
       title: "Code with Clarity",
       body: "My teaching initiative: JavaScript and React workshops that take developers past syntax into how things actually work — from closures to rendering models — so they code with understanding, not recipes.",
     },
     {
-      icon: "shield-check",
       title: "Governance & Standards",
       body: "Coding standards, architectural reviews, and review workflows that make the right way the easy way. Governance that developers experience as clarity, not bureaucracy.",
     },
     {
-      icon: "users",
       title: "People Growth",
       body: "Mentoring and appraisals treated with engineering rigor: clear growth paths, honest feedback, and senior developers grown into leads who set standards of their own.",
     },
     {
-      icon: "target",
       title: "Product-Driven Execution",
       body: "Close collaboration with product, UX, and backend — technical roadmaps that exist to serve business outcomes, with delivery ownership from release planning to production stability.",
     },

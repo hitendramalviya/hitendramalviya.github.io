@@ -1,31 +1,57 @@
 @import "tailwindcss";
 
-@theme inline {
-  --color-base: #060b16;
-  --color-surface: #0b1322;
-  --color-raised: #131e33;
-  --color-edge: #1e2a44;
-  --color-ink: #edf2fa;
-  --color-soft: #9dacc3;
-  --color-faint: #64748b;
-  --color-accent: #2563eb;
-  --color-accent-soft: #3b82f6;
-  --color-glow: #38bdf8;
+/*
+ * Ink & Saffron — design tokens.
+ *
+ * Warm paper ground, near-black ink, one saffron accent. Text colours meet
+ * WCAG AA (4.5:1) on the surfaces they are used on; `accent` itself is for
+ * large display text and decoration only — use `accent-ink` for small text.
+ * Contrast ratios are listed in README.md.
+ */
+@theme {
+  --color-canvas: #f6f1e7;
+  --color-surface: #fbf8f2;
+  --color-sunken: #efe7d8;
+  --color-line: #ddd3c2;
+  --color-line-strong: #bfb29b;
 
-  /* Light "paper" surface for the printable resume route */
-  --color-paper: #fffdf9;
-  --color-paper-ink: #1c1c20;
-  --color-paper-soft: #44444b;
-  --color-paper-faint: #75757d;
-  --color-paper-edge: #e9e5dd;
+  --color-ink: #16150f;
+  --color-ink-soft: #48443b;
+  --color-ink-muted: #66604f;
+
+  --color-accent: #c8691f;
+  --color-accent-ink: #9c4a12;
+  --color-accent-wash: #f1dfc8;
+
+  --color-on-ink: #f6f1e7;
+  --color-on-ink-soft: #cfc6b4;
+  --color-on-ink-accent: #e9a067;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display:
-    var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
 }
 
-html {
-  scroll-behavior: smooth;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  /* One focus style for the whole site; dark sections override --focus-ring. */
+  :focus-visible {
+    outline: 2px solid var(--focus-ring, var(--color-accent-ink));
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background-color: var(--color-accent-wash);
+    color: var(--color-ink);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -40,22 +66,12 @@ html {
   }
 }
 
-body {
-  background-color: var(--color-base);
-  color: var(--color-ink);
-}
-
-::selection {
-  background-color: var(--color-accent);
-  color: #fff;
-}
-
 @media print {
   @page {
     size: A4;
     margin: 0;
   }
   body {
-    background-color: var(--color-paper);
+    background-color: var(--color-surface);
   }
 }

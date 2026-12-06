@@ -1,95 +1,53 @@
-import { CheckIcon } from "./icons";
-import { SectionHeading } from "./section-heading";
+import { work } from "@/content/profile";
+import { Section } from "./ui/section";
 
-const caseStudies = [
-  {
-    title: "Making an engineering org AI-native",
-    tag: "Technical Director · AI Transformation",
-    challenge:
-      "Deliver faster at enterprise scale without trading away quality — while AI tooling matured faster than teams could evaluate it.",
-    approach:
-      "Drove evaluation and integration of AI productivity tools across the organization: agentic coding workflows, automation of routine engineering tasks, and adoption guardrails so speed and quality scaled together.",
-    impact: [
-      "Accelerated delivery cycles across engineering teams",
-      "Routine work automated — attention shifted to design and edge cases",
-      "AI-assisted development as standard practice, not an experiment",
-    ],
-  },
-  {
-    title: "UI architecture for enterprise telecom platforms",
-    tag: "Comviva · Architecture & Governance",
-    challenge:
-      "Large-scale enterprise applications, multiple cross-functional teams — and no single source of truth for how frontend should be built, reviewed, or shipped.",
-    approach:
-      "Defined the UI architecture strategy end to end: scalable application structures, coding standards for the React and Next.js ecosystem, review workflows, and CI/CD quality gates adopted across teams.",
-    impact: [
-      "One architecture standard shared by every team",
-      "Production stability owned through release planning and review discipline",
-      "Faster onboarding — the structure explains itself",
-    ],
-  },
-];
+const columns = [
+  { key: "challenge", label: "Challenge" },
+  { key: "approach", label: "Architectural approach" },
+] as const;
 
 export function Work() {
   return (
-    <section id="work" className="scroll-mt-28 px-4 py-20">
-      <div className="mx-auto max-w-5xl">
-        <SectionHeading
-          eyebrow="Case Studies"
-          title="Problems, decisions, outcomes"
-        />
-        <div className="mt-10 space-y-6">
-          {caseStudies.map((cs) => (
-            <article
-              key={cs.title}
-              className="overflow-hidden rounded-2xl border border-edge bg-surface transition-colors duration-200 hover:border-accent/50"
-            >
-              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-edge px-6 py-5 sm:px-8">
-                <h3 className="font-display text-lg font-semibold text-ink sm:text-xl">
-                  {cs.title}
-                </h3>
-                <span className="rounded-full bg-accent/15 px-3 py-1 text-xs font-semibold tracking-wider text-glow uppercase">
-                  {cs.tag}
-                </span>
-              </div>
-              <div className="grid gap-px bg-edge md:grid-cols-3">
-                <div className="bg-surface p-6 sm:p-7">
-                  <h4 className="text-xs font-semibold tracking-[0.18em] text-faint uppercase">
-                    Challenge
-                  </h4>
-                  <p className="mt-3 text-sm leading-relaxed text-soft">
-                    {cs.challenge}
-                  </p>
-                </div>
-                <div className="bg-surface p-6 sm:p-7">
-                  <h4 className="text-xs font-semibold tracking-[0.18em] text-faint uppercase">
-                    Architectural approach
-                  </h4>
-                  <p className="mt-3 text-sm leading-relaxed text-soft">
-                    {cs.approach}
-                  </p>
-                </div>
-                <div className="bg-surface p-6 sm:p-7">
-                  <h4 className="text-xs font-semibold tracking-[0.18em] text-faint uppercase">
+    <Section id="work" index="03" eyebrow={work.eyebrow} title={work.title}>
+      <div className="space-y-16">
+        {work.caseStudies.map((study) => (
+          <article
+            key={study.title}
+            className="grid gap-8 md:grid-cols-[12rem_1fr] md:gap-10"
+          >
+            <p className="text-sm leading-snug text-ink-muted">{study.tag}</p>
+            <div>
+              <h3 className="font-display text-3xl leading-tight tracking-tight">
+                {study.title}
+              </h3>
+              <div className="mt-8 grid gap-8 lg:grid-cols-3">
+                {columns.map(({ key, label }) => (
+                  <div key={key} className="border-t border-line pt-4">
+                    <h4 className="text-xs font-semibold tracking-[0.16em] text-ink-muted uppercase">
+                      {label}
+                    </h4>
+                    <p className="mt-3 leading-relaxed text-ink-soft">
+                      {study[key]}
+                    </p>
+                  </div>
+                ))}
+                <div className="border-t-2 border-accent pt-4">
+                  <h4 className="text-xs font-semibold tracking-[0.16em] text-accent-ink uppercase">
                     Impact
                   </h4>
                   <ul className="mt-3 space-y-2.5">
-                    {cs.impact.map((item) => (
-                      <li
-                        key={item}
-                        className="flex gap-2.5 text-sm leading-relaxed text-soft"
-                      >
-                        <CheckIcon className="mt-0.5 size-4 shrink-0 text-glow" />
+                    {study.impact.map((item) => (
+                      <li key={item} className="leading-relaxed text-ink">
                         {item}
                       </li>
                     ))}
                   </ul>
                 </div>
               </div>
-            </article>
-          ))}
-        </div>
+            </div>
+          </article>
+        ))}
       </div>
-    </section>
+    </Section>
   );
 }
