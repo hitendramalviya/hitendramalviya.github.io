@@ -41,3 +41,6 @@ next-env.d.ts
 
 # python
 __pycache__
+
+# local Claude Code tooling (kept out of the public repo)
+/.claude/
