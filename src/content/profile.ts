@@ -161,17 +161,18 @@ export const hero = {
 
 export const about = {
   eyebrow: "Executive Summary",
-  title: "Architecture strategy that ships as product",
+  title: "From enterprise architecture to GenAI in production",
   paragraphs: [
-    "As Technical Director at Comviva, I own the frontend architecture strategy for large-scale enterprise platforms — scalable application structures, governance, and the engineering standards that keep multiple cross-functional teams shipping consistently on React and Next.js.",
-    "My path spans 15+ years and every major shift in the web’s evolution — from ASP.NET through KnockoutJS to modern React ecosystems. That perspective is the job: knowing which patterns survive scale, which migrations pay for themselves, and how to keep a platform fast while the organization around it grows.",
-    "Today my focus is making engineering organizations AI-native — evaluating and integrating AI productivity tools, automating routine engineering work, and building agentic pipelines that accelerate delivery cycles without trading away quality.",
+    "As Technical Director at Comviva, I work where customers and engineering meet: understanding the business problem, shaping the solution architecture, and leading the cross-functional teams that build and run it on large-scale enterprise platforms.",
+    "My path spans 15+ years and every major shift in how software is built — from ASP.NET through KnockoutJS to modern React and Next.js ecosystems. That perspective is the job: knowing which patterns survive scale, which migrations pay for themselves, and how to keep a platform reliable while the organization around it grows.",
+    "Today my focus is generative AI: architecting GenAI and agentic solutions end to end so they hold up against real enterprise constraints — security, data, cost and scale — and making engineering organizations AI-native in how they design, build and ship.",
   ],
   impactTitle: "Leadership impact",
   impact: [
-    "Defined org-wide UI architecture strategy and coding standards for React and Next.js ecosystems",
-    "Aligned technical roadmaps with business goals across product, backend, and UX functions",
+    "[Add a GenAI or agentic AI solution you have architected — the customer problem, your design, and the outcome]",
     "Embedded AI productivity tooling and agentic pipelines into everyday delivery workflows",
+    "Defined org-wide architecture strategy and coding standards for React and Next.js ecosystems",
+    "Aligned technical roadmaps with business goals across product, backend, and UX functions",
     "Owned release planning, production stability, and CI/CD quality gates across teams",
     "Grew developers into senior engineers and leads through mentoring, reviews, and appraisals",
   ],
@@ -261,23 +262,23 @@ export const work = {
 
 export const leadership = {
   eyebrow: "Leadership & Methodology",
-  title: "Multiplying engineers, not just shipping code",
+  title: "Leading teams through the shift to AI-native delivery",
   pillars: [
     {
-      title: "Code with Clarity",
-      body: "My teaching initiative: JavaScript and React workshops that take developers past syntax into how things actually work — from closures to rendering models — so they code with understanding, not recipes.",
+      title: "Customer-Facing Architecture",
+      body: "Working directly with customers and with product, UX, and backend teams — turning business problems into solution designs and roadmaps, and owning delivery from release planning to production stability.",
     },
     {
-      title: "Governance & Standards",
-      body: "Coding standards, architectural reviews, and review workflows that make the right way the easy way. Governance that developers experience as clarity, not bureaucracy.",
+      title: "Standards & AI Guardrails",
+      body: "Coding standards, architecture reviews, and adoption guardrails for AI tooling that make the right way the easy way — so speed and quality scale together, and governance feels like clarity, not bureaucracy.",
     },
     {
       title: "People Growth",
       body: "Mentoring and appraisals treated with engineering rigor: clear growth paths, honest feedback, and senior developers grown into leads who set standards of their own.",
     },
     {
-      title: "Product-Driven Execution",
-      body: "Close collaboration with product, UX, and backend — technical roadmaps that exist to serve business outcomes, with delivery ownership from release planning to production stability.",
+      title: "Code with Clarity",
+      body: "My teaching initiative: JavaScript and React workshops that take developers past syntax into how things actually work — from closures to rendering models — so they code with understanding, not recipes. [Add any GenAI sessions, talks or workshops you run]",
     },
   ] satisfies readonly LeadershipPillar[],
 } as const;
@@ -340,11 +341,10 @@ export const contact = {
 /** Content specific to the printable one-page resume at /resume. */
 export const resume = {
   metaDescription:
-    "One-page resume of Hitendra Malviya — Frontend Architect, Engineering Leader, and JavaScript & React mentor.",
-  tagline:
-    "Frontend Architect · Engineering Leader · JavaScript & React Mentor",
+    "One-page resume of Hitendra Malviya — Technical Director, GenAI Solution Architect, and engineering leader.",
+  tagline: "Technical Director · GenAI Solution Architect · Engineering Leader",
   summary:
-    "Frontend architect and JavaScript specialist with 15+ years of experience building scalable, maintainable web platforms. I lead engineering organizations, mentor developers, and apply Generative AI to make frontend development faster and more enjoyable.",
+    "Solution architect and engineering leader with 15+ years of experience building scalable, maintainable enterprise platforms. I lead engineering organizations, mentor developers, and architect Generative AI solutions that are built to run in production.",
   experience: [
     {
       role: "Technical Director",
