@@ -61,8 +61,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${fraunces.variable}`}>
-      <body className="bg-canvas font-sans text-ink antialiased">
+    <html
+      lang="en"
+      className={`${inter.variable} ${fraunces.variable}`}
+      // Tells Next.js the smooth scrolling in globals.css is intentional, so it
+      // can turn it off during route transitions.
+      data-scroll-behavior="smooth"
+    >
+      {/* Browser extensions (e.g. ColorZilla's cz-shortcut-listen) add attributes
+          to <body> before React hydrates. Suppressing applies to this element's
+          own attributes only, not to its children. */}
+      <body
+        className="bg-canvas font-sans text-ink antialiased"
+        suppressHydrationWarning
+      >
         {children}
       </body>
     </html>
