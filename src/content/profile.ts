@@ -177,7 +177,7 @@ export const about = {
   ],
   impactTitle: "Leadership impact",
   impact: [
-    "[Add a GenAI or agentic AI solution you have architected — the customer problem, your design, and the outcome]",
+    "Architected an agentic AI solution that turns Figma-led requirements into a micro-frontend architecture, published as independently deployable units",
     "Embedded AI productivity tooling and agentic pipelines into everyday delivery workflows",
     "Defined org-wide architecture strategy and coding standards for React and Next.js ecosystems",
     "Aligned technical roadmaps with business goals across product, backend, and UX functions",
@@ -239,6 +239,20 @@ export const work = {
   eyebrow: "Case Studies",
   title: "Problems, decisions, outcomes",
   caseStudies: [
+    {
+      title: "Agentic design-to-delivery: Figma to micro-frontends",
+      tag: "Agentic AI · Micro-frontend architecture",
+      challenge:
+        "Turning Figma-led requirements into production UI was slow and manual, and a single monolithic frontend meant every feature waited on one shared release.",
+      approach:
+        "Architected an agentic AI solution that reads Figma-led requirements, breaks them into self-contained features and generates each as its own micro-frontend, packaged and published as an independently deployable unit.",
+      impact: [
+        "Design-to-code handoff driven by agents instead of manual spec translation",
+        "Each micro-frontend builds, versions and releases on its own cycle",
+        "Teams ship features independently instead of waiting on one monolithic release",
+        "[Add a metric: e.g. time from design hand-off to first deployable build]",
+      ],
+    },
     {
       title: "Making an engineering org AI-native",
       tag: "Technical Director · AI Transformation",
