@@ -76,7 +76,7 @@ export const person = {
   currentRole: "Technical Director",
   location: "Bengaluru, India",
   email: "hitendramalviya@gmail.com",
-  phone: { display: "+91 90392 36569", href: "tel:+919039236569" },
+  phone: { display: "+91 99866 99005", href: "tel:+919986699005" },
 } as const;
 
 export const socials: readonly SocialLink[] = [
